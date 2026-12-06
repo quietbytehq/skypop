@@ -20,6 +20,8 @@ On Linux with snapd, install from the [Snap Store](https://snapcraft.io/skypop):
 sudo snap install skypop
 ```
 
+**How to Play (PDF):** [docs/SkyPop-How-to-Play.pdf](docs/SkyPop-How-to-Play.pdf) — controls, goal and scoring on one page; also included in the release downloads.
+
 ## Controls
 
 | Action | Keyboard / mouse | Gamepad |
